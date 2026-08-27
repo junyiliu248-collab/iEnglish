@@ -1,0 +1,9 @@
+{
+  "name": "自然地理 · IELTS 词汇",
+  "short_name": "自然地理",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f7f3ec",
+  "theme_color": "#243536",
+  "icons": [{"src":"app-icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
